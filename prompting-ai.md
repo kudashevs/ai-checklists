@@ -14,6 +14,3 @@ single conversation, not for working with repositories or large projects.
     - [ ] don't forget to provide some examples of done, if you have any in mind (a sample)
     - [ ] don't forget to provide some completion checks of done, if you have any in mind (the verification)
 
-## License
-
-The MIT License (MIT). Please see the [License File](LICENSE) for more information.
