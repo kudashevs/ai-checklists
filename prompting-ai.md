@@ -7,10 +7,10 @@ single conversation, not for working with repositories or large projects.
 - [ ] read the official prompting guide for the specific model, if any exists
 - [ ] review the best practices for the AI and the specific model, if you haven't done so in the last two weeks
 - [ ] while prompting
-    - [ ] describe clearly and precisely what you want to achieve (a task)
-    - [ ] don't forget to mention why you are doing this (the intent/reasons)
-    - [ ] don't forget to mention what AI is allowed to do and what it isn't allowed to do (rules/guardrails)
-    - [ ] don't forget to describe what the definition of done is (the result)
-    - [ ] don't forget to provide some examples of done, if you have any in mind (a sample)
-    - [ ] don't forget to provide some completion checks of done, if you have any in mind (the verification)
+    - [ ] describe clearly and precisely what you want to achieve (**a task**)
+    - [ ] don't forget to mention why you are doing this (**the intent/reasons**)
+    - [ ] don't forget to mention what AI is allowed to do and what it isn't allowed to do (**rules/guardrails**)
+    - [ ] don't forget to describe what the definition of done is (**the result**)
+    - [ ] don't forget to provide some examples of done, if you have any in mind (**a sample**)
+    - [ ] don't forget to provide some completion checks of done, if you have any in mind (**verification**)
 
